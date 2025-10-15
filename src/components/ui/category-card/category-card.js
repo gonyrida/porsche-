@@ -27,7 +27,7 @@ class CategoryCard extends BaseComponent {
 
   render() {
     const href = this.getAttribute("href") || "#";
-    const image = this.getAttribute("image") || "/src/assets/card/car.png";
+    const image = this.getAttribute("image") || "/assets/card/car.png";
     const title = this.getAttribute("title") || "Text";
 
     this.innerHTML = `

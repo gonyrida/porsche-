@@ -117,13 +117,14 @@ class BannerComponent extends BaseComponent {
   setDefaults() {
     const variantDefaults = {
       primary: {
-        backgroundMobile: "../../../../src/assets/img/boy2.jpeg",
-        backgroundDesktop: "../../../../src/assets/img/boy1.jpeg",
-        logoSrc: "../../../../src/assets/img/download (1).svg",
+        backgroundMobile: "/assets/img/boy2.jpeg",
+        backgroundDesktop: "/assets/img/boy1.jpeg",
+        logoSrc: "/assets/img/download (1).svg",
         buttonLabel: "Discover now",
       },
       secondary: {
-        backgroundMobile: "../../../../src/assets/img/camping2.jpeg",
+        backgroundMobile: "/assets/img/camping2.jpeg",
+        backgroundDesktop: "/assets/img/camping1.jpeg",
         backgroundDesktop: "../../../../src/assets/img/camping1.jpeg",
         heading: "Porsche outdoor equipment",
       },

@@ -27,7 +27,7 @@ h1 {
 
 .hero .hero-bg {
   inset: 0;
-  background-image: url("/src/assets/image/porsche-design-hero.avif");
+  background-image: url("/assets/image/porsche-design-hero.avif");
   background-size: cover;
   background-position: center;
   filter: brightness(0.5);
