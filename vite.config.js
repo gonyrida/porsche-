@@ -3,8 +3,20 @@ import path from "path";
 import { fileURLToPath } from "url";
 import AutoImport from "unplugin-auto-import/vite";
 
-const filename = fileURLToPath(import.meta.url);
-const dirname = path.dirname(__filename);
+import { glob } from "glob";
+
+const rootDir = path.dirname(fileURLToPath(import.meta.url));
+
+// Find all HTML files and create entry points
+const htmlFiles = glob.sync("*.html");
+const pages = glob.sync("pages/**/*.html");
+const allHtml = [...htmlFiles, ...pages];
+
+const input = allHtml.reduce((acc, file) => {
+  const name = path.basename(file, ".html");
+  acc[name] = path.resolve(rootDir, file);
+  return acc;
+}, {});
 
 export default defineConfig({
   base: "./",
@@ -12,20 +24,25 @@ export default defineConfig({
     port: 3000,
     open: true,
   },
+  build: {
+    rollupOptions: {
+      input,
+    },
+  },
   resolve: {
     alias: {
-      "@assets": path.resolve(dirname, "./src/assets/assets.js"),
-      "@ui": path.resolve(dirname, "./src/components/ui/index.js"),
-      "@components": path.resolve(dirname, "./src/components/index.js"),
-      "@layout": path.resolve(dirname, "./src/components/layout/index.js"),
-      "@data": path.resolve(dirname, "./src/data"),
+      "@assets": path.resolve(rootDir, "./src/assets/assets.js"),
+      "@ui": path.resolve(rootDir, "./src/components/ui/index.js"),
+      "@components": path.resolve(rootDir, "./src/components/index.js"),
+      "@layout": path.resolve(rootDir, "./src/components/layout/index.js"),
+      "@data": path.resolve(rootDir, "./src/data"),
     },
   },
   plugins: [
     AutoImport({
       imports: [
         {
-          [path.resolve(__dirname, "src/components/base-component.js")]: ["BaseComponent"],
+          [path.resolve(rootDir, "src/components/base-component.js")]: ["BaseComponent"],
         },
       ],
       dts: true,
