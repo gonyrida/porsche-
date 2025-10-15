@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <script type="module" src="/main.js"></script>
     <link rel="stylesheet" href="/src/styles/index.css" />
-    <link rel="stylesheet" href="../authentication-page/login-page.css" />
-    <link rel="icon" type="image/svg" href="../../src/assets/brand-logo/porsche-icon.svg" />
+    <link rel="stylesheet" href="/pages/authentication-page/login-page.css" />
+    <link rel="icon" type="image/svg" href="/src/assets/brand-logo/porsche-icon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Log in</title>
   </head>
@@ -13,7 +13,7 @@
     <div class="bg-screen bg-white flex flex-col items-center justify-center">
       <!-- Left image shown only on large screens -->
       <div class="left-side-image">
-        <img src="../../src/assets/image/bgAuthPage.webp" alt="Porsche promotional background" />
+        <img src="/src/assets/image/bgAuthPage.webp" alt="Porsche promotional background" />
       </div>
       <!-- login card  -->
       <div class="login-card bg-white flex flex-row items-center justify-center px-5 py-5">
@@ -22,7 +22,7 @@
           <div class="flex flex-col items-center justify-center gap-5">
             <img
               class="brand-logo"
-              src="../../src/assets/brand-logo/porsche-icon-text.svg"
+              src="/src/assets/brand-logo/porsche-icon-text.svg"
               alt="logotext"
             />
           </div>
@@ -41,7 +41,7 @@
             <div class="otp-input flex flex-col w-full gap-3">
               <legend-textbox placeholder="Porsche ID*"></legend-textbox>
               <div class="captcha-class flex items-center justify-center">
-                <img src="../../src/assets/image/captcha.svg" alt="captcha" />
+                <img src="/src/assets/image/captcha.svg" alt="captcha" />
               </div>
               <legend-textbox placeholder="Enter the code shown above*"></legend-textbox>
             </div>
@@ -49,12 +49,12 @@
               <base-button
                 label="Login with password"
                 variant="primary"
-                href="../authentication-page/login-password.html"
+                href="/pages/authentication-page/login-password.html"
               ></base-button>
               <base-button
                 label="Get login code via email"
                 variant="secondary"
-                href="../authentication-page/email-login-page.html"
+                href="/pages/authentication-page/email-login-page.html"
               ></base-button>
               <!-- divider-line -->
               <div class="flex flex-row items-center w-full">
@@ -65,7 +65,7 @@
               <base-button
                 label="Create Porsche ID"
                 variant="secondary"
-                href="../authentication-page/sign-up-page.html"
+                href="/pages/authentication-page/sign-up-page.html"
               ></base-button>
             </div>
           </div>
