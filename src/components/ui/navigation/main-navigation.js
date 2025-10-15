@@ -26,11 +26,11 @@ class MainNavigation extends BaseComponent {
 
   updateTemplate() {
     const navItems = [
-      { href: "/pages/all-category/all-category.html", label: "All categories  |" },
-      { href: "/pages/porsche-design/porsche-design.html", label: "PORSCHE DESIGN" },
-      { href: "/pages/watches/watches.html", label: "Watches" },
-      { href: "/pages/vehicle-accessories/vehicle-accessories.html", label: "Vehicle Accessories" },
-      { href: "/pages/eye-wear/eyewear.html", label: "Eyewear" },
+      { href: "/all-category.html", label: "All categories  |" },
+      { href: "/porsche-design.html", label: "PORSCHE DESIGN" },
+      { href: "/watches.html", label: "Watches" },
+      { href: "/vehicle-accessories.html", label: "Vehicle Accessories" },
+      { href: "/eyewear.html", label: "Eyewear" },
     ];
 
     const navList = navItems
